@@ -61,12 +61,16 @@ It adapts its output to conversations, documents, projects, code, research, URLs
 - **pi-package-workflow** — canonical package development and release workflow.
 - **poc** — disposable Docker/OrbStack proof-of-concept environments.
 
+### Theme
+
+`workbench-dark` keeps Pi's dark palette while making tool paths and execution output a lighter white-gray for better readability.
+
 See [`context.md`](context.md) for architecture and maintenance conventions.
 
 ## Install
 
 ```bash
-pi install git:github.com/NhanChau2409/pi-workbench@v0.4.12
+pi install git:github.com/NhanChau2409/pi-workbench@v0.5.2
 ```
 
 Use `/reload` in an existing Pi session after updating.

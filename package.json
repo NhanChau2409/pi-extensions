@@ -1,6 +1,6 @@
 {
   "name": "pi-workbench",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "A personal Pi workbench for project workflows, web tools, skills, and prompt templates.",
   "keywords": [
     "pi-package",
@@ -30,6 +30,7 @@
     "prompts/tldr.md",
     "prompts/technical.md",
     "skills",
+    "themes",
     "README.md",
     "context.md",
     "SECURITY.md",
@@ -48,6 +49,9 @@
     "prompts": [
       "./prompts/tldr.md",
       "./prompts/technical.md"
+    ],
+    "themes": [
+      "./themes/workbench-dark.json"
     ]
   },
   "scripts": {
