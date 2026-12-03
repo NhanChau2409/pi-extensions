@@ -10,7 +10,7 @@ Personal executable extensions for [Pi](https://pi.dev). Static Pi configuration
 ## Install
 
 ```bash
-pi install git:github.com/NhanChau2409/pi-extensions@v1.0.0
+pi install git:github.com/NhanChau2409/pi-extensions@v1.0.1
 ```
 
 Use `/reload` in an existing Pi session after updating.
