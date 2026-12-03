@@ -70,7 +70,7 @@ See [`context.md`](context.md) for architecture and maintenance conventions.
 ## Install
 
 ```bash
-pi install git:github.com/NhanChau2409/pi-workbench@v0.5.2
+pi install git:github.com/NhanChau2409/pi-workbench@v0.5.3
 ```
 
 Use `/reload` in an existing Pi session after updating.
