@@ -1,9 +1,7 @@
-# Security policy
+# Security
 
-Pi packages run with the user's full system permissions. Review extension and skill changes carefully, avoid exposing credentials, and treat fetched web content as untrusted.
+Pi extensions run with the user's full system permissions. Review all changes and never expose credentials.
 
-The `poc` skill uses Docker containers to reduce accidental host modification; it does not claim that containers safely contain actively malicious code, especially with host bind mounts. Never mount the Docker socket, host credential directories, or Pi session state into an untrusted lab.
+`web_fetch` treats fetched pages as untrusted, rejects URL credentials and private network destinations, validates redirects, and limits response size. `web_search` uses Pi's existing OpenAI Codex credential rather than storing another credential.
 
-The `web_fetch` tool blocks local and non-public network destinations and validates redirects, but it is not a browser or a sandbox.
-
-Report vulnerabilities privately through GitHub Security Advisories for `NhanChau2409/pi-workbench`. Do not include active credentials or sensitive host data.
+Report vulnerabilities privately through GitHub Security Advisories for `NhanChau2409/pi-extensions`. Do not include active credentials or sensitive host data.

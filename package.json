@@ -1,61 +1,37 @@
 {
-  "name": "pi-workbench",
-  "version": "0.5.3",
-  "description": "A personal Pi workbench for project workflows, web tools, skills, and prompt templates.",
+  "name": "pi-extensions",
+  "version": "1.0.0",
+  "description": "Personal Pi extensions for secure web search and page fetching.",
   "keywords": [
     "pi-package",
     "pi-extension",
-    "pi-skill",
-    "agent-skills",
-    "project-management",
-    "prompt-template",
-    "tldr",
     "web-search",
-    "web-fetch",
-    "docker",
-    "poc"
+    "web-fetch"
   ],
-  "homepage": "https://github.com/NhanChau2409/pi-workbench#readme",
+  "homepage": "https://github.com/NhanChau2409/pi-extensions#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NhanChau2409/pi-workbench.git"
+    "url": "git+https://github.com/NhanChau2409/pi-extensions.git"
   },
   "bugs": {
-    "url": "https://github.com/NhanChau2409/pi-workbench/issues"
+    "url": "https://github.com/NhanChau2409/pi-extensions/issues"
   },
   "license": "MIT",
   "type": "module",
   "files": [
-    "extensions",
-    "prompts/tldr.md",
-    "prompts/technical.md",
-    "skills",
-    "themes",
+    "extensions/web-tools",
     "README.md",
-    "context.md",
     "SECURITY.md",
     "LICENSE",
     "NOTICE.md"
   ],
   "pi": {
     "extensions": [
-      "./extensions/project/index.ts",
-      "./extensions/web-tools/index.ts",
-      "./extensions/minimal-tui/index.ts"
-    ],
-    "skills": [
-      "./skills"
-    ],
-    "prompts": [
-      "./prompts/tldr.md",
-      "./prompts/technical.md"
-    ],
-    "themes": [
-      "./themes/workbench-dark.json"
+      "./extensions/web-tools/index.ts"
     ]
   },
   "scripts": {
-    "test": "tsx --test test/**/*.test.ts",
+    "test": "tsx --test test/web-tools/*.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -65,13 +41,11 @@
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*",
-    "@earendil-works/pi-tui": "*",
     "typebox": "*"
   },
   "devDependencies": {
     "@earendil-works/pi-ai": "0.85.1",
     "@earendil-works/pi-coding-agent": "0.85.1",
-    "@earendil-works/pi-tui": "0.85.1",
     "@types/html-to-text": "^9.0.4",
     "tsx": "^4.23.1",
     "typebox": "^1.0.22",
